@@ -1,6 +1,8 @@
 # Rush Hour, Eight Arms
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Eight%20Arms%2C%20One%20Ramen%20Pot-orange)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/muse-band/makefun-ramen-octopus/rank.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
+[![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/muse-band/makefun-ramen-octopus/reward.svg)](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
 Entry for the make.fun bounty [Eight Arms, One Ramen Pot](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0) by @mrprabz.
 
